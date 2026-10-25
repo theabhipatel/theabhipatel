@@ -48,7 +48,7 @@ My academic background is in Agriculture, but my passion for technology led me i
 ## 🎨 Frontend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,sass,materialui,vite,webpack,babel,figma" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,redux,html,css,tailwind,sass,materialui,vite,webpack,babel,figma" />
 </p>
 
 ---
@@ -56,7 +56,7 @@ My academic background is in Agriculture, but my passion for technology led me i
 ## ⚙️ Backend
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,graphql,postman" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,express,nestjs,graphql,postman" />
 </p>
 
 ---
